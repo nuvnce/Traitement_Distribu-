@@ -216,8 +216,9 @@ docker compose down -v
 ## 👥 Auteurs
 
 Projet réalisé dans le cadre du module **Big Data & Systèmes Distribués**.
-Étudiant : **Daniel ESSONANI**
-Encadrants : **DR. Séna APEKE**
+
+* Étudiant : **Daniel ESSONANI**
+* Encadrants : **DR. Séna APEKE**
 
 ---
 
